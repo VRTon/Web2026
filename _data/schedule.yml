@@ -1,9 +1,15 @@
-current_year: 2026
+current_year: 2027
 official_timezone:
   id: "America/Santiago"
   label: "Chile"
 
 editions:
+  - year: 2027
+    event: "VRTon 2027"
+    days: []
+    slots: []
+    activities: []
+
   - year: 2026
     event: "VRTon 2026"
     start_date: "2026-11-06"

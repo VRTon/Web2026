@@ -1,7 +1,7 @@
 - year: 2026
   slug: '2026'
   title: Cielos de Cristal
-  amount: USD 3,339
+  amount: USD 3,377.61
   beneficiary: Teletón Chile
   start_date: '2026-11-06T20:00:00-03:00'
   end_date: '2026-11-08T01:00:00-03:00'
@@ -9,10 +9,10 @@
     es: 6 y 7 de noviembre de 2026
     en: November 6–7, 2026
   cover:
-    path: /assets/2026/cielos-de-cristal-hero-background.webp
+    path: /assets/Eventos/2026/event-2026-20.webp
     alt:
-      es: Ilustración oficial de Cielos de Cristal, VRTon 2026
-      en: Official Cielos de Cristal artwork for VRTon 2026
+      es: Foto grupal de los participantes de VRTon 2026 en el escenario
+      en: Group photo of VRTon 2026 participants on stage
   volunteers:
   - 3D Master
   - ValenVRC
@@ -54,7 +54,107 @@
   - not-a-skinwalker
   - Pipe
   - Le_Fifi
-  images: []
+  images:
+    - path: "/assets/Eventos/2026/event-2026-1.webp"
+      alt:
+        es: "Dos avatares conversan en una terraza al atardecer junto a la transmisión de Teletón."
+        en: "Two avatars chat on a rooftop at sunset beside the Teletón broadcast."
+    - path: "/assets/Eventos/2026/event-2026-2.webp"
+      alt:
+        es: "Cuatro participantes posan en el escenario con los brazos en alto."
+        en: "Four participants pose on stage with their arms raised."
+    - path: "/assets/Eventos/2026/event-2026-3.webp"
+      alt:
+        es: "Dos avatares con orejas de gato se toman una selfie bajo luces azules."
+        en: "Two cat-eared avatars take a selfie under blue lights."
+    - path: "/assets/Eventos/2026/event-2026-4.webp"
+      alt:
+        es: "Foto de grupo frente al cristal azul suspendido en los anillos de la plaza."
+        en: "Group photo in front of the blue crystal suspended inside rings in the plaza."
+    - path: "/assets/Eventos/2026/event-2026-5.webp"
+      alt:
+        es: "Cuatro avatares posan frente a la pantalla de Drinking Cloud en la pista de baile."
+        en: "Four avatars pose in front of the Drinking Cloud screen on the dance floor."
+    - path: "/assets/Eventos/2026/event-2026-6.webp"
+      alt:
+        es: "Dos participantes saludan junto a la pantalla con las instrucciones para donar."
+        en: "Two participants wave beside a screen showing how to donate."
+    - path: "/assets/Eventos/2026/event-2026-7.webp"
+      alt:
+        es: "Un avatar apunta un rayo azul hacia una figura gigante en la arena bajo la cúpula."
+        en: "An avatar aims a blue beam at a giant figure in the domed arena."
+    - path: "/assets/Eventos/2026/event-2026-8.webp"
+      alt:
+        es: "Presentación de una maqueta 3D en la pantalla curva del escenario."
+        en: "A 3D model is presented on the curved stage screen."
+    - path: "/assets/Eventos/2026/event-2026-9.webp"
+      alt:
+        es: "Tres participantes se dirigen al público desde el escenario central."
+        en: "Three participants address the audience from the main stage."
+    - path: "/assets/Eventos/2026/event-2026-10.webp"
+      alt:
+        es: "Un avatar con el emblema de VRTon guiña un ojo mientras sostiene una taza."
+        en: "An avatar wearing the VRTon emblem winks while holding a cup."
+    - path: "/assets/Eventos/2026/event-2026-11.webp"
+      alt:
+        es: "Dos avatares de pelo azul junto al atril del escenario."
+        en: "Two blue-haired avatars beside the lectern on stage."
+    - path: "/assets/Eventos/2026/event-2026-12.webp"
+      alt:
+        es: "Participantes reunidos en los sofás alrededor de una mesa en la terraza."
+        en: "Participants gather on sofas around a table on the terrace."
+    - path: "/assets/Eventos/2026/event-2026-13.webp"
+      alt:
+        es: "Tres avatares posan en primer plano y uno hace la señal de la paz."
+        en: "Three avatars pose for a close-up as one flashes a peace sign."
+    - path: "/assets/Eventos/2026/event-2026-14.webp"
+      alt:
+        es: "Tres participantes posan en la plaza al atardecer, uno con un sombrero de bruja."
+        en: "Three participants pose in the plaza at sunset, one wearing a witch hat."
+    - path: "/assets/Eventos/2026/event-2026-15.webp"
+      alt:
+        es: "Tres avatares con orejas puntiagudas en el escenario, uno con una espada turquesa."
+        en: "Three pointed-eared avatars on stage, one holding a turquoise sword."
+    - path: "/assets/Eventos/2026/event-2026-16.webp"
+      alt:
+        es: "Un avatar de pelo azul saluda desde un banco de la plaza."
+        en: "A blue-haired avatar waves from a bench in the plaza."
+    - path: "/assets/Eventos/2026/event-2026-17.webp"
+      alt:
+        es: "Tres participantes conversan en un banco junto a la escultura de anillos."
+        en: "Three participants chat on a bench beside the ring sculpture."
+    - path: "/assets/Eventos/2026/event-2026-18.webp"
+      alt:
+        es: "Una fila de avatares con disfraces de distintos colores sobre el escenario."
+        en: "A line of avatars in colorful costumes on stage."
+    - path: "/assets/Eventos/2026/event-2026-19.webp"
+      alt:
+        es: "Participantes sentados en círculo en la plaza de VRTon."
+        en: "Participants sit in a circle in the VRTon plaza."
+    - path: "/assets/Eventos/2026/event-2026-20.webp"
+      alt:
+        es: "Foto grupal en el escenario frente a una pantalla con una batería."
+        en: "Group photo on stage in front of a screen showing a drum kit."
+    - path: "/assets/Eventos/2026/event-2026-22.webp"
+      alt:
+        es: "Dos participantes posan bajo el marcador de 3339 junto al logo de Cielos de Cristal."
+        en: "Two participants pose under the 3339 counter beside the Cielos de Cristal logo."
+    - path: "/assets/Eventos/2026/event-2026-23.webp"
+      alt:
+        es: "Cuatro avatares frente al mural de las comunidades y artistas de VRTon."
+        en: "Four avatars in front of the wall of VRTon community and artist logos."
+    - path: "/assets/Eventos/2026/event-2026-24.webp"
+      alt:
+        es: "Grupo de avatares bajo la iluminación azul de la fiesta."
+        en: "A group of avatars under the blue lights at the party."
+    - path: "/assets/Eventos/2026/event-2026-25.webp"
+      alt:
+        es: "Tres participantes frente al escenario con el corazón de VRTon y fuegos artificiales."
+        en: "Three participants in front of the stage with the VRTon heart and fireworks."
+    - path: "/assets/Eventos/2026/event-2026-26.webp"
+      alt:
+        es: "Dos avatares en la cabina de DJ frente a una pantalla con rayos verdes."
+        en: "Two avatars in the DJ booth in front of a screen with green beams."
   communities:
   - name: ElPecado
     logo: /assets/Comunidades/ElPecado.webp

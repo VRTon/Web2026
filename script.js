@@ -153,40 +153,6 @@
   var preferences = getPreferences();
   applyPreferences(preferences, false);
 
-  function setupResultCounter() {
-    var number = document.querySelector("[data-result-total]");
-    if (!number) return;
-    var total = Number(number.dataset.resultTotal);
-    if (!Number.isFinite(total)) return;
-    var formatter = new Intl.NumberFormat("en-US");
-    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    function shouldSkipMotion() {
-      return reducedMotion.matches || root.dataset.reduceMotion === "true";
-    }
-    if (shouldSkipMotion()) return;
-
-    function animate() {
-      var start = performance.now();
-      function update(now) {
-        var progress = shouldSkipMotion() || document.hidden ? 1 : Math.min((now - start) / 1400, 1);
-        number.textContent = formatter.format(Math.round(total * (1 - Math.pow(1 - progress, 3))));
-        if (progress < 1) window.requestAnimationFrame(update);
-      }
-      window.requestAnimationFrame(update);
-    }
-
-    if (!("IntersectionObserver" in window)) return animate();
-    var observer = new IntersectionObserver(function (entries) {
-      if (entries.some(function (entry) { return entry.isIntersecting; })) {
-        observer.disconnect();
-        animate();
-      }
-    });
-    observer.observe(number);
-  }
-
-  setupResultCounter();
-
   var preferenceDialog = document.getElementById("accessibility-dialog");
   var lastDialogTrigger = null;
 

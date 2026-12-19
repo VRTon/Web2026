@@ -3,6 +3,9 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 
+# Local source captures for the published WebP gallery
+/assets/Eventos/2026/VRChat_*.png
+
 # Bundler
 .bundle/
 vendor/
