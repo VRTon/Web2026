@@ -47,7 +47,7 @@ layout: default
         <h2 id="gallery-title">{{ t.event_page.gallery }}</h2>
         <p>{% if event.images.size > 0 %}{{ t.event_page.gallery_intro }}{% else %}{{ t.event_page.no_images }}{% endif %}</p>
       </div>
-      <div class="gallery-grid">
+      <div class="gallery-grid{% if event.images.size > 3 %} gallery-grid-extended{% endif %}">
         {% for image in event.images %}
           {% assign image_alt = image.alt[active_lang] | default: image.alt.es %}
           <button class="gallery-item" type="button" data-gallery-image="{{ image.path | relative_url }}" data-gallery-alt="{{ image_alt | escape }}">
@@ -97,12 +97,14 @@ layout: default
   </section>
 </main>
 
+{% if event.images.size > 0 %}
 <dialog class="image-dialog" id="image-dialog" aria-label="{{ t.event_page.gallery }}">
   <form method="dialog">
     <button class="icon-button" aria-label="{{ t.accessibility.close }}">×</button>
   </form>
   <img src="" alt="">
 </dialog>
+{% endif %}
 
 <script type="application/ld+json">
 {

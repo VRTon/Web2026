@@ -43,7 +43,8 @@ if __name__ == "__main__":
 
     # Paths mirror the originals so identical filenames in different folders do not collide.
     for source in sorted((ROOT / "assets/Eventos").glob("*/*.webp")):
-        for width in ((480, 960, 1920) if source.stem.endswith("-1") else (480, 960)):
+        cover = source.stem == "event-2026-20" if source.parent.name == "2026" else source.stem.endswith("-1")
+        for width in ((480, 960, 1920) if cover else (480, 960)):
             relative = source.relative_to(ROOT / "assets")
             destination = Path("assets/thumbnails") / relative.parent / f"{source.stem}-{width}.webp"
             resize(source.relative_to(ROOT), destination, width, by_width=True, lossless=False)

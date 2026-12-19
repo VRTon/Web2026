@@ -4,21 +4,20 @@ Bilingual Jekyll site. Edit shared styles in `styles.scss`; Jekyll compiles them
 to compressed `/styles.css` using Dart Sass. Page behavior lives in `script.js`,
 and translations live in `_data/i18n/{es,en}.yml`.
 
-The homepage displays the final VRTon 2026 result: **US$3,339** raised,
-with a thank-you message and an invitation to next year's edition in Spanish and
-English. Discord is the main way to join the community, alongside social media
-logos. Livestream, attendance and volunteer signup buttons were removed.
-The total is present in the HTML; a 1.4-second count-up plays once when it enters
-the viewport. System and site reduced-motion preferences keep the final amount
-static, as does browsing without JavaScript.
+The VRTon 2027 homepage uses the default logo and directs visitors to Discord.
+Leave event dates empty in `_data/site.yml` until confirmed. Both dates are
+required for Event structured data. The current `/schedule/` points to the empty
+2027 entry in `_data/schedule.yml` until activities are published.
 
 ## Edition archive
 
 `_data/events.yml` stores each edition's published total, beneficiary, communities
-and volunteer credits. The 2026 entry snapshots the current team and community
-catalogues, with its dates and official artwork as `cover`. Its `images` list
-is empty until event photographs are available. Add photographs there to populate
-the gallery. Routes: `/events/2026/` and `/schedule/2026/`, plus their English versions.
+and volunteer credits. The 2026 entry preserves **USD 3,339** raised for
+Teletón Chile, the team, participating communities, dates and group photo
+as `cover`. Its `images` list links to the 25 photos in chronological order.
+The gallery uses WebP copies and responsive previews. The original VRChat PNG
+captures stay local. The archive is available at `/events/2026/` and
+`/schedule/2026/` in both languages.
 
 ## Donations
 
@@ -26,10 +25,9 @@ The donation guide lives at `/donar/` and `/en/donar/`. In `_data/site.yml`, set
 `current_event.donation_url` to the confirmed official donation URL, and set
 `donation_start_date` and `donation_end_date` to ISO 8601 timestamps including
 the UTC offset. These dates are independent of the event dates. The start is
-inclusive; the end is exclusive. Leave unknown values empty. Donations open on
-November 6 at 10:00, Chile time. The closing date is still a provisional
-placeholder matching the event schedule (November 8 at 01:00, Chile time);
-replace it when confirmed.
+inclusive; the end is exclusive. Leave unknown values empty. The donation instructions and
+receipt submission are hidden until the official URL is set. Review the
+beneficiary and portal instructions in both languages before enabling them.
 
 The page shows a countdown before opening, the official donation button while
 open (only when its URL is configured), and a closed notice afterward. Receipt
@@ -67,7 +65,7 @@ Browser checks and a deployed Lighthouse run are separate from these checks.
 ## Team page
 
 The team page lives at `/equipo/` and `/en/equipo/`. Edit `_data/team.yml` to
-add directors, team leaders, artists, and affiliated creators/sellers. Each person
+add directors, deputy directors, artists, and affiliated creators/sellers. Each person
 has a public `name`, a translated `role` (`es` / `en`), and a `photo` path. Use
 square photos, ideally 480 × 480 px; a missing photo displays the VRTon logo.
 For logos, set `logo: true` to display the complete image on a dark background,
@@ -75,8 +73,11 @@ preserving transparent white artwork and avoiding cropping.
 The `volunteers` list contains names only. Empty categories show a translated
 pending message; historical rosters are not reused as the current team.
 
-Collaborating groups reuse `_data/communities_2026.yml`. At the next edition,
-update the year in `team.yml` and the community data source in `equipo/index.html`.
+Directors and deputy directors stay visible across editions. The year in
+`team.yml` controls the artists, affiliates and volunteer list.
+Replace the 2026 roster before changing its year. For 2027 collaborators, add
+`_data/communities_2027.yml` following the 2026 format. The homepage, team and
+schedule templates look up the community catalogue for the relevant year.
 Use `thumbnail` for an existing smaller logo, or `logo` for the original. Leave
 `logo` empty when no file is available. Avoid checking `site.static_files` in
 localized templates: Polyglot excludes shared assets while processing English.
@@ -88,7 +89,6 @@ event photos, community logos or brand previews, install Pillow locally and run
 
 Schedule activities in `_data/schedule.yml` can optionally include
 `communities: ["Copa Cabana", "JugandoConL4g"]`. Use exact names from
-`_data/communities_2026.yml`; each matching community appears as a circular logo
+the corresponding `_data/communities_YEAR.yml`. Each matching community appears as a circular logo
 on the right of the card, using its `thumbnail` or falling back to `logo`.
-Omit `communities` for cards without logos. Update the community data source in
-`_layouts/schedule.html` when moving to a new edition.
+Omit `communities` for cards without logos.

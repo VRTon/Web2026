@@ -42,7 +42,7 @@
     </div>
 
     <div class="footer-bottom">
-        <p>&copy; 2026 {{ t.footer_v2.copyright }}</p>
+        <p>&copy; {{ site.data.site.current_event.year }} {{ t.footer_v2.copyright }}</p>
         <div class="footer-languages" aria-label="{{ t.nav_v2.language }}">
             <a href="/"{% if active_lang == 'es' %} aria-current="page"{% endif %}>ES</a>
             <a href="/en/"{% if active_lang == 'en' %} aria-current="page"{% endif %}>EN</a>

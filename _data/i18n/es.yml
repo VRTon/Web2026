@@ -7,33 +7,31 @@ footer:
   code_of_conduct: "Código de Conducta"
   volunteering: "Términos de Voluntariado"
 home:
-  hero:
-    title: "VRTon 2026"
   faq:
     left:
       - question: "¿Qué es VRTon?"
         answer_html: "VRTon es una iniciativa voluntaria que une comunidades del metaverso de realidad virtual para lograr objetivos solidarios. Nos enfocamos en educación, inspiración, empatía y filantropía, usando la tecnología para ayudar a otros y mejorar vidas."
       - question: "¿Cómo puedo asistir al evento?"
-        answer_html: "El evento de este año se realizará el <b>6 y 7 de noviembre</b>. Puedes asistir uniéndote a nuestro <a href='https://vrc.group/VRTON.0659'>grupo de VRChat</a>. El evento es completamente gratuito."
+        answer_html: "Únete a nuestro <a href='https://vrc.group/VRTON.0659'>grupo de VRChat</a>. La entrada es gratuita. Anunciaremos las fechas de 2027 aquí y en Discord."
       - question: "¿Necesito equipo VR para participar?"
         answer_html: "No. Aunque un visor VR brinda la experiencia más inmersiva, puedes participar desde una computadora o incluso desde tu teléfono."
       - question: "¿Cómo puedo ser voluntario?"
-        answer_html: "Siempre estamos buscando personas apasionadas para sumarse al equipo. Haz clic <a href='VOLUNTEERING_URL'>aquí</a> para conocer más sobre oportunidades de voluntariado."
+        answer_html: "Entra a nuestro <a href='DISCORD_URL'>servidor de Discord</a> para conocer las próximas convocatorias y saber cómo colaborar."
     right:
       - question: "¿A dónde va el dinero?"
         answer_html: "El 100% de los fondos recaudados va directamente a las organizaciones y causas aliadas. Promovemos las donaciones a través de enlaces oficiales y no recaudamos dinero directamente."
       - question: "¿Qué tipo de actividades habrá en VRTon?"
-        answer_html: "Encontrarás actividades para distintos intereses y edades, incluyendo conciertos y espectáculos en vivo, talleres educativos, campañas de concientización y encuentros comunitarios."
+        answer_html: "En ediciones anteriores hubo conciertos, sesiones de DJ, talleres y encuentros comunitarios. Publicaremos el itinerario de 2027 cuando esté confirmado."
       - question: "¿Cómo me mantengo al día con los eventos?"
         answer_html: "Sigue nuestras redes sociales (Discord, Instagram, X, TikTok, YouTube y Twitch) para enterarte de novedades, anuncios y contenido detrás de escena."
 
 legal:
   terms:
-    title: "Términos y Condiciones VRTon 2026"
+    title: "Términos y Condiciones VRTon"
     subtitle: "Normas y Políticas del Evento"
     sections:
       scope:
-        title: "Términos y Condiciones de VRTon 2026"
+        title: "Términos y Condiciones de VRTon"
         subtitle: "1. Alcance"
         content: "Estos Términos y Condiciones aplican al uso de todos los espacios y actividades relacionadas con VRTon, incluyendo el evento principal, el servidor de Discord, el grupo de VRChat, la página web oficial y las redes sociales. Se aplican antes, durante y después del evento."
       compliance:
@@ -65,9 +63,9 @@ legal:
         conduct: "VRTon no se hace responsable por la conducta de los usuarios dentro o fuera de los espacios oficiales."
         asis: "Todo el contenido y los servicios se entregan \"tal cual\" (\"as is\"), sin garantía de funcionamiento o soporte futuro."
         acceptance: "La participación implica aceptación de estas condiciones y de las decisiones de moderación."
-        donations: "Todas las donaciones de VRTon 2026 se realizan por los medios oficiales de donación proveídos por la organización benéfica seleccionada. VRTon no se hace responsable de ninguna transacción realizada por medios no oficiales."
+        donations: "Todas las donaciones de VRTon se realizan por los medios oficiales de donación proveídos por la organización benéfica seleccionada. VRTon no se hace responsable de ninguna transacción realizada por medios no oficiales."
   code_of_conduct:
-    title: "Código de Conducta VRTon 2026"
+    title: "Código de Conducta VRTon"
     subtitle: "Reglas y Normas del Evento"
     sections:
       introduction:
@@ -119,7 +117,7 @@ legal:
         disruption_avatars: "Uso de avatares ofensivos, molestos o con efectos destinados a interrumpir."
         disruption_exploits: "Uso de clientes modificados u otro recurso destinado a explotar los sistemas del evento para beneficio propio o disrupción de la experiencia de los demás."
   volunteering:
-    title: "Términos de Voluntariado y Colaboración VRTon 2026"
+    title: "Términos de Voluntariado y Colaboración VRTon"
     subtitle: "Conoce las condiciones para formar parte del equipo VRTon"
     sections:
       intro:
@@ -177,7 +175,7 @@ errors:
 donate_page:
   eyebrow: "Donaciones"
   title: "Cómo donar"
-  intro: "Apoya a Teletón Chile por sus canales oficiales y envía tu comprobante para sumar tu aporte al total de la comunidad VRTon."
+  intro: "Aquí anunciaremos las fechas y el canal oficial para donar durante VRTon 2027."
   period_label: "Cuándo donar"
   period_title: "Período de donación"
   opens: "Apertura"
@@ -192,9 +190,9 @@ donate_page:
   official_link: "Donar en el portal oficial"
   no_script: "Activa JavaScript para consultar la disponibilidad actual y la cuenta regresiva. También puedes consultar al equipo por Discord."
   safety_label: "Solo medios oficiales"
-  safety_title: "Tu aporte va directo a Teletón"
+  safety_title: "Tu aporte va directo a la organización beneficiaria"
   no_money: "VRTon no recibe, recauda ni administra el dinero de las donaciones."
-  official_only: "Dona únicamente por los canales oficiales de Teletón Chile. No transfieras dinero a miembros del equipo ni a cuentas particulares que digan representar a VRTon."
+  official_only: "Usa únicamente el canal oficial de la organización beneficiaria. No transfieras dinero a miembros del equipo ni a cuentas personales."
   discord_help: "Consultar por Discord"
   steps_label: "Paso a paso"
   steps_title: "Haz que tu aporte cuente"
@@ -239,12 +237,8 @@ legal_ui:
   support: "Gracias por ayudarnos a construir una comunidad más segura, amable e inclusiva."
 
 home_v2:
-  eyebrow: "VRTon 2026 · Evento finalizado"
-  lead: "VRTon reúne comunidades de realidad virtual para compartir, celebrar y apoyar causas solidarias a través de un evento gratuito y abierto."
-  result_raised: "recaudados juntos"
-  result_thanks: "¡Gracias por hacerlo posible!"
-  next_year_title: "¡Nos vemos el próximo año!"
-  next_year_text: "Súmate a Discord para ser parte de la próxima edición."
+  eyebrow: "Comunidades virtuales, impacto real"
+  lead: "Vuelve nuestro evento solidario en VRChat. Anunciaremos las fechas y actividades en Discord."
   join_discord: "Entrar a Discord"
   social_label: "Sigue a VRTon en redes"
   donation_pending: "El enlace oficial de donación se publicará cuando la organización beneficiaria lo confirme."
@@ -266,21 +260,18 @@ home_v2:
       text: "VRTon es una iniciativa impulsada por voluntarios que reúne a personas y comunidades de distintas partes del mundo en torno a una pasión común: la tecnología, la realidad virtual y su capacidad para conectar personas.<br><br>Utilizamos la realidad virtual, principalmente a través de VRChat, como un espacio para promover la solidaridad, educar y concientizar sobre distintas realidades, fortalecer los vínculos entre comunidades y recaudar fondos para generar un impacto positivo y tangible."
       image: "/assets/Eventos/2025/event-2025-1.webp"
       image_alt: "Foto grupal de participantes de VRTon 2025 en VRChat"
-    - title: "En apoyo a Teletón Chile"
-      text: "Por cuarto año consecutivo, VRTon apoya a <b>Teletón Chile</b>, una institución sin fines de lucro que entrega rehabilitación integral gratuita a niñas, niños y jóvenes con discapacidad motora y promueve su inclusión social. Las donaciones se realizan únicamente por los canales oficiales de Teletón."
+    - title: "Nuestro apoyo a Teletón Chile"
+      text: "De 2023 a 2026, VRTon apoyó a <b>Teletón Chile</b>, una institución sin fines de lucro que entrega rehabilitación integral gratuita a niñas, niños y jóvenes con discapacidad motora y promueve su inclusión social. Los aportes se hicieron por los canales oficiales de Teletón."
       image: "/assets/Eventos/2024/event-2024-2.webp"
       image_alt: "Participantes reunidos durante VRTon 2024"
       cta_label: "Conoce más sobre Teletón"
       cta_url: "https://www.teleton.cl/"
-    - title: "24+ horas de amor"
-      text: "Este <b>6 y 7 de noviembre</b> podrás disfrutar de una amplia variedad de actividades, espectáculos y talleres en vivo. Las actividades se repartirán entre dos instancias: la principal y la de fiesta. El evento es completamente gratuito y abierto a todo público. <b>No necesitas un visor de realidad virtual para entrar</b>; puedes acceder desde tu computadora o teléfono."
+    - title: "Participa con o sin visor"
+      text: "La entrada a VRTon es gratuita. Puedes participar en VRChat desde tu computadora o un teléfono compatible. <b>No necesitas un visor de realidad virtual.</b>"
       image: "/assets/Eventos/2025/event-2025-2.webp"
       image_alt: "Participantes reunidos durante VRTon 2025"
-      cta_label: "Revisar el itinerario"
-      cta_path: "schedule/"
-#    - title: "Entra con o sin visor"
-#      text: "El evento se realizará en VRChat. No necesitas un visor de realidad virtual: puedes entrar desde una PC o un teléfono compatible. También se transmitirá por YouTube, Twitch y TikTok."
-#      show_vrchat: true
+      cta_label: "Ver actividades de 2026"
+      cta_path: "schedule/2026/"
   events_kicker: "Nuestra historia"
   events_title: "Ediciones anteriores"
   events_intro: "Fotos, comunidades y cifras publicadas de las ediciones anteriores de VRTon."
@@ -288,28 +279,24 @@ home_v2:
   communities: "Comunidades participantes"
   view_event: "Ver edición"
   view_all: "Ver todas las ediciones"
-  participants_title: "Comunidades de VRTon 2026"
-  schedule_kicker: "Itinerario 2026"
-  schedule_title: "Dos días para encontrarnos"
-  schedule_text: "Este año podrás disfrutar de espectáculos en vivo, sesiones de DJ, charlas, actividades comunitarias, talleres y mucho más, repartidos entre la instancia principal y la de fiesta."
-  schedule_cta: "Ver itinerario"
-  schedule_image_alt: "Mascota robótica de VRTon con un cartel que anuncia el itinerario listo y disponible"
+  participants_title: "Comunidades de VRTon"
   faq_kicker: "Información útil"
   faq_title: "Preguntas frecuentes"
-  faq_image_alt: "Mascota de cristal de VRTon 2026"
   participate_title: "VRTon se construye entre todos"
-  participate_text: "La próxima edición empieza con la comunidad. Entra a nuestro Discord si quieres colaborar o ser parte de VRTon el próximo año."
+  participate_text: "¿Quieres colaborar en VRTon 2027? Entra a Discord para conocer a la comunidad y enterarte de las próximas convocatorias."
 
 team_page:
   title: "Nuestro equipo"
   intro: "Las personas y comunidades que unen su talento, tiempo y energía para hacer posible VRTon."
-  directors: "Equipo Directivo"
-  leaders: "Líderes de equipo"
+  directors: "Directores"
+  leaders: "Subdirectores"
   artists: "Artistas"
   affiliates: "Creadores Afiliados"
   volunteers: "Voluntarios"
   collaborators: "Grupos colaboradores"
   collaborators_intro: "Las comunidades que nos acompañan en esta edición."
+  join_title: "¿Quieres unirte al equipo?"
+  join_text: "Mantente al tanto en nuestro Discord. Allí anunciaremos cuándo se abren las inscripciones para el voluntariado de VRTon 2027."
   people_pending: "Próximamente compartiremos los nombres, las fotos y los roles de quienes forman parte de este equipo."
   volunteers_pending: "Próximamente compartiremos los nombres de los voluntarios de esta edición."
 
@@ -381,6 +368,8 @@ schedule:
   activity_details: "Detalles de la actividad"
   open_details: "Abrir detalles"
   no_activity: "Sin actividad en esta instancia"
+  pending_title: "Itinerario en preparación"
+  pending_text: "Publicaremos aquí las actividades y los horarios de VRTon 2027 cuando estén confirmados."
   archive_empty_title: "Itinerario no publicado"
   archive_empty_text: "Todavía no hay actividades documentadas para esta edición. La página queda disponible para incorporar el archivo cuando se confirme la información."
   back_editions: "Volver a ediciones"
@@ -421,10 +410,10 @@ footer_v2:
   copyright: "VRTon. Todos los derechos reservados."
 
 seo:
-  team_title: "Equipo VRTon"
-  team_description: "Conoce a los directores, líderes, artistas, creadores y voluntarios de VRTon, y a los grupos colaboradores de esta edición."
-  home_title: "VRTon 2026 — Comunidades virtuales, impacto real"
-  home_description: "VRTon 2026 se realizará el 6 y 7 de noviembre. Un evento solidario gratuito que reúne comunidades de realidad virtual."
+  team_title: "Equipo VRTon 2027"
+  team_description: "Conoce a los directores y subdirectores de VRTon y descubre dónde se anunciará la convocatoria de voluntariado para 2027."
+  home_title: "VRTon 2027 — Comunidades virtuales, impacto real"
+  home_description: "VRTon vuelve en 2027. Únete a nuestra comunidad en Discord para conocer las fechas y actividades del evento solidario en VRChat."
   schedule_title: "Itinerario VRTon"
   schedule_description: "Itinerario de VRTon con horarios adaptados a la zona horaria local."
   editions_title: "Todas las ediciones de VRTon"

@@ -1,9 +1,8 @@
-# Current team only. Historical volunteers remain in events.yml.
+# Directors and deputy directors stay visible across editions.
 # Each person has name, translated role (es/en), and photo.
 # Use square photos, ideally 480 x 480 px, at /assets/team/.
 # An empty photo displays the VRTon logo until a photo is provided.
 # Set logo: true to show the full image on a dark background without cropping.
-year: "2026"
 directors:
   - name: "3D Master"
     role: { es: "Director", en: "Director" }
@@ -24,12 +23,12 @@ leaders:
   - name: "YuanX"
     role: { es: "Líder de Moderación", en: "Moderation Lead" }
     photo: "/assets/team/YuanX.webp"
-  - name: "MiiileChan"
-    role: { es: "Coordinadora de Creadores", en: "Creator Coordinator" }
-    photo: "/assets/team/MilleChan.webp"
   - name: "DannySmile"
     role: { es: "Consultor", en: "Consultant" }
     photo: "/assets/team/DannySmile.webp"
+
+# This year applies to artists, affiliates and volunteers only.
+year: "2026"
 artists:
   - name: "Sperto"
     role: { es: "DJ", en: "DJ" }

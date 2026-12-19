@@ -5,6 +5,7 @@ layout: default
 {% assign t = site.data.i18n[active_lang] | default: site.data.i18n.es %}
 {% assign schedule_data = site.data.schedule %}
 {% assign schedule = schedule_data.editions | where: "year", page.schedule_year | first %}
+{% assign community_key = 'communities_' | append: schedule.year %}
 {% assign party_promo = schedule.party_promo %}
 {% assign cafe_promo = schedule.cafe_promo %}
 {% assign official_timezone = schedule.official_timezone | default: schedule_data.official_timezone %}
@@ -19,8 +20,9 @@ layout: default
       <div>
         <p class="eyebrow">VRTon {{ schedule.year }}</p>
         <h1>{{ t.schedule.title }} {{ schedule.year }}</h1>
-        <p>{{ t.schedule.intro }}</p>
+        {% if schedule.activities.size > 0 %}<p>{{ t.schedule.intro }}</p>{% endif %}
       </div>
+      {% if schedule.activities.size > 0 %}
       <dl class="timezone-card">
         <div>
           <dt>{{ t.schedule.local_timezone }}</dt>
@@ -31,6 +33,7 @@ layout: default
           <dd>{{ official_timezone.label }}</dd>
         </div>
       </dl>
+      {% endif %}
     </div>
   </header>
 
@@ -103,7 +106,7 @@ layout: default
                               {% if activity.communities.size > 0 %}
                                 <span class="schedule-community-logos">
                                   {% for community_name in activity.communities %}
-                                    {% assign community = site.data.communities_2026.communities | where: 'name', community_name | first %}
+                                    {% assign community = site.data[community_key].communities | where: 'name', community_name | first %}
                                     {% if community %}
                                       {% assign community_image = community.thumbnail | default: community.logo %}
                                       {% if community_image and community_image != '' %}
@@ -132,9 +135,15 @@ layout: default
         <h2 class="sr-only" id="schedule-table-title">{{ t.schedule.title }} {{ schedule.year }}</h2>
         <div class="empty-state">
           <span class="empty-state-icon" aria-hidden="true">▷</span>
-          <h2>{{ t.schedule.archive_empty_title }}</h2>
-          <p>{{ t.schedule.archive_empty_text }}</p>
-          <a class="button button-secondary" href="{{ lang_root | append: 'ediciones/' | relative_url }}">{{ t.schedule.back_editions }}</a>
+          {% if page.page_id == 'schedule' %}
+            <h2>{{ t.schedule.pending_title }}</h2>
+            <p>{{ t.schedule.pending_text }}</p>
+            <a class="button button-secondary" href="{{ lang_root | append: 'ediciones/' | relative_url }}">{{ t.nav_v2.previous_editions }}</a>
+          {% else %}
+            <h2>{{ t.schedule.archive_empty_title }}</h2>
+            <p>{{ t.schedule.archive_empty_text }}</p>
+            <a class="button button-secondary" href="{{ lang_root | append: 'ediciones/' | relative_url }}">{{ t.schedule.back_editions }}</a>
+          {% endif %}
         </div>
       {% endif %}
     </div>
@@ -166,6 +175,7 @@ layout: default
 </dialog>
 {% endif %}
 
+{% assign schedule_path = lang_root | append: page.url | replace: '//', '/' %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -181,7 +191,7 @@ layout: default
       "@type": "ListItem",
       "position": 2,
       "name": {{ t.schedule.title | append: ' ' | append: schedule.year | jsonify }},
-      "item": {{ site.url | append: page.url | jsonify }}
+      "item": {{ site.url | append: schedule_path | jsonify }}
     }
   ]
 }

@@ -3,15 +3,15 @@ layout: default
 lang: es
 permalink: /
 page_id: home
-title: "VRTon 2026 — Comunidades virtuales, impacto real"
-description: "VRTon 2026 se realizará el 6 y 7 de noviembre. Un evento solidario gratuito que reúne comunidades de realidad virtual."
-image: "/assets/Eventos/2025/event-2025-1.webp"
+title: "VRTon 2027 — Comunidades virtuales, impacto real"
+description: "VRTon vuelve en 2027. Únete a nuestra comunidad en Discord para conocer las fechas y actividades del evento solidario en VRChat."
+image: "/assets/thumbnails/logo-560.webp"
 ---
 {% assign active_lang = site.active_lang | default: site.default_lang | default: site.lang | default: 'es' %}
 {% assign t = site.data.i18n[active_lang] | default: site.data.i18n.es %}
 {% assign current_event = site.data.site.current_event %}
-{% assign current_communities = site.data.communities_2026.communities %}
-{% assign volunteer_url = current_event.volunteer_form[active_lang] | default: current_event.volunteer_form.es %}
+{% assign community_key = 'communities_' | append: current_event.year %}
+{% assign current_communities = site.data[community_key].communities %}
 {% assign faq_items = t.home.faq.left | concat: t.home.faq.right %}
 {% assign lang_root = '/' %}
 {% if active_lang != site.default_lang %}
@@ -36,37 +36,26 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
     </div>
     <div class="content-shell hero-grid">
       <div class="hero-edition-logo" aria-hidden="true">
-        {% include responsive-image.html src="/assets/2026/vrton-cielos-de-cristal.webp" width=1600 height=1600 widths="800,1100,1600" sizes="(max-width: 384px) calc(134.2vw - 43px), (max-width: 820px) 473px, 559px" loading="eager" fetchpriority="high" %}
+        {% include responsive-image.html src=site.logo width=560 height=560 widths="280,560" sizes="(max-width: 820px) 240px, 400px" loading="eager" fetchpriority="high" %}
       </div>
       <div class="hero-copy">
-        <div class="hero-result">
-          <p class="hero-eyebrow">{{ t.home_v2.eyebrow }}</p>
-          <h1 id="hero-title" class="hero-result-amount" aria-label="US$3,339 {{ t.home_v2.result_raised | escape }}">
-            <span aria-hidden="true"><span class="hero-result-currency">US$</span><span data-result-total="3339">3,339</span></span>
-          </h1>
-          <div class="hero-result-caption">
-            <p class="hero-result-label">{{ t.home_v2.result_raised }}</p>
-            <p class="hero-result-thanks">{{ t.home_v2.result_thanks }}</p>
-          </div>
-          <div class="hero-next-year">
-            <h2>{{ t.home_v2.next_year_title }}</h2>
-            <p>{{ t.home_v2.next_year_text }}</p>
-            <div class="hero-connect">
-              <a class="button discord-button" href="{{ site.data.site.community.discord }}" target="_blank" rel="noopener noreferrer">
-                <span class="social-icon" aria-hidden="true">{% include social-icons/discord.svg %}</span>
-                <span>{{ t.home_v2.join_discord }}</span>
-                <span aria-hidden="true">↗</span>
+        <p class="eyebrow">{{ t.home_v2.eyebrow }}</p>
+        <h1 id="hero-title">VRTon <span>{{ current_event.year }}</span></h1>
+        <p class="hero-lead">{{ t.home_v2.lead }}</p>
+        <div class="hero-connect">
+          <a class="button discord-button" href="{{ site.data.site.community.discord }}" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon" aria-hidden="true">{% include social-icons/discord.svg %}</span>
+            <span>{{ t.home_v2.join_discord }}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <nav class="hero-socials" aria-label="{{ t.home_v2.social_label }}">
+            {% for social in site.data.site.social %}
+              {% assign social_icon = social.name | downcase | prepend: 'social-icons/' | append: '.svg' %}
+              <a href="{{ social.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ social.name }}" title="{{ social.name }}">
+                <span class="social-icon" aria-hidden="true">{% include {{ social_icon }} %}</span>
               </a>
-              <nav class="hero-socials" aria-label="{{ t.home_v2.social_label }}">
-                {% for social in site.data.site.social %}
-                  {% assign social_icon = social.name | downcase | prepend: 'social-icons/' | append: '.svg' %}
-                  <a href="{{ social.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ social.name }}" title="{{ social.name }}">
-                    <span class="social-icon" aria-hidden="true">{% include {{ social_icon }} %}</span>
-                  </a>
-                {% endfor %}
-              </nav>
-            </div>
-          </div>
+            {% endfor %}
+          </nav>
         </div>
       </div>
     </div>
@@ -167,24 +156,11 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
     </div>
   </section>
 
-  <section class="section schedule-preview" aria-labelledby="schedule-title">
-    <div class="content-shell schedule-preview-grid">
-      <div>
-        <p class="eyebrow">{{ t.home_v2.schedule_kicker }}</p>
-        <h2 id="schedule-title">{{ t.home_v2.schedule_title }}</h2>
-        <p>{{ t.home_v2.schedule_text }}</p>
-        <a class="button button-accent" href="{{ lang_root | append: 'schedule/' | relative_url }}">{{ t.home_v2.schedule_cta }}</a>
-      </div>
-      {% include responsive-image.html src="/assets/2026/itinerario-listo.webp" alt=t.home_v2.schedule_image_alt class="schedule-preview-image" width=1536 height=1024 widths="480,960,1440" sizes="(max-width: 820px) calc(100vw - 20px), 55vw" %}
-    </div>
-  </section>
-
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="content-shell faq-layout">
       <div class="section-heading faq-heading">
         <p class="eyebrow">{{ t.home_v2.faq_kicker }}</p>
         <h2 id="faq-title">{{ t.home_v2.faq_title }}</h2>
-        {% include responsive-image.html src="/assets/2026/cielos-de-cristal-faq-mascot.webp" alt=t.home_v2.faq_image_alt class="faq-mascot" width=1244 height=1265 widths="400,800" sizes="(max-width: 820px) 320px, 352px" %}
       </div>
       <div class="faq-list">
         {% for item in faq_items %}
@@ -193,7 +169,7 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
               <span>{{ item.question }}</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </summary>
-            <div class="faq-answer">{{ item.answer_html | replace: 'VOLUNTEERING_URL', volunteer_url }}</div>
+            <div class="faq-answer">{{ item.answer_html | replace: 'DISCORD_URL', site.data.site.community.discord }}</div>
           </details>
         {% endfor %}
       </div>
@@ -202,7 +178,7 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
 
   <section class="section participation-section" aria-labelledby="participate-title">
     <div class="content-shell participation-shell">
-      <div class="participation-stage" data-community-wings>
+      <div class="participation-stage"{% if current_communities.size > 0 %} data-community-wings{% endif %}>
         <span class="participation-abstract-art" aria-hidden="true"></span>
 
         <div class="participation-heading">
@@ -243,6 +219,7 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
   </section>
 </main>
 
+{% if current_event.start_date.size > 0 and current_event.end_date.size > 0 %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -254,7 +231,7 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
   "eventStatus": "https://schema.org/EventScheduled",
   "isAccessibleForFree": true,
   "url": {{ site.url | append: lang_root | jsonify }},
-  "image": [{{ site.url | append: latest_archived_event.images.first.path | jsonify }}],
+  "image": [{{ site.url | append: page.image | jsonify }}],
   "description": {{ t.home_v2.lead | jsonify }},
   "location": {
     "@type": "VirtualLocation",
@@ -274,6 +251,7 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
   }
 }
 </script>
+{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -285,7 +263,7 @@ image: "/assets/Eventos/2025/event-2025-1.webp"
       "name": {{ item.question | jsonify }},
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": {{ item.answer_html | replace: 'VOLUNTEERING_URL', volunteer_url | strip_html | jsonify }}
+        "text": {{ item.answer_html | replace: 'DISCORD_URL', site.data.site.community.discord | strip_html | jsonify }}
       }
     }{% unless forloop.last %},{% endunless %}
     {% endfor %}

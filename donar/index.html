@@ -43,7 +43,7 @@ page_id: donate
           <div><strong data-donation-value>00</strong><span>{{ t.home_v2.countdown_seconds }}</span></div>
         </div>
         <div data-donation-state="open" hidden>
-          {% if event.donation_url != blank %}
+          {% if event.donation_url.size > 0 %}
             <a class="button button-primary" href="{{ event.donation_url | escape }}" target="_blank" rel="noopener noreferrer">{{ d.official_link }} <span aria-hidden="true">↗</span></a>
           {% else %}
             <p>{{ t.home_v2.donation_pending }}</p>
@@ -61,6 +61,7 @@ page_id: donate
     </div>
   </section>
 
+  {% if event.donation_url.size > 0 %}
   <section class="section section-tinted" aria-labelledby="donation-steps-title">
     <div class="content-shell">
       <div class="section-heading section-heading-wide">
@@ -96,4 +97,5 @@ page_id: donate
       <p>{{ d.accounting_limit }}</p>
     </div>
   </section>
+  {% endif %}
 </main>

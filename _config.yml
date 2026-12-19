@@ -84,5 +84,6 @@ exclude:
   - assets/README.md
   - assets/2026/Manual de Marca/
   - assets/2026/Posters/
+  - assets/Eventos/2026/VRChat_*.png
   - scripts/
   - workers/
